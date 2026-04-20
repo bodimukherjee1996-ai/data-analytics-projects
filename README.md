@@ -1,56 +1,109 @@
 
-# 🚆 UK Railways Performance Analysis – Power BI Dashboard
+# 🚆 UK Railways Performance & Revenue Analytics
 
-## 📌 Project Overview
-This project presents an end-to-end **Power BI analysis of UK railway operations**, focusing on revenue performance, passenger journeys, delays, and refunds.  
-The dashboard is designed for **executive-level monitoring and operational insights**, enabling stakeholders to identify high-performing routes, delay drivers, and revenue leakage due to refunds.
+## 🚀 Business Problem
 
----
+Railway systems must balance **punctuality, capacity, and revenue optimization**.
+Delays, uneven demand distribution, and inefficient scheduling negatively impact both **customer experience** and **operational efficiency**.
 
-## 📊 Key Business Metrics
-- **Total Revenue:** £742K  
-- **Net Revenue:** £703K  
-- **Total Trips:** 32K  
-- **Average Ticket Price:** £23  
-- **Average Delay Minutes:** 49 mins  
-- **Total Refunds:** 1,118  
-- **Refund Revenue Impact:** £39K  
-- **Refund Rate:** ~5%
+This project analyzes UK railway data to identify **performance bottlenecks, demand patterns, and revenue drivers**, enabling data-driven operational decisions.
 
 ---
 
-## 📈 Analytical Coverage
+## 🎯 Objective
 
-### Revenue & Profitability Analysis
-- Revenue and Net Revenue trends by **month**, **ticket type**, and **ticket class**
-- Identification of **top 5 revenue-generating rail routes**
-- Analysis of **most and least profitable departure stations**
-- Profit per trip comparison across major routes
+* Analyze train performance and delay patterns
+* Identify peak demand periods across time and routes
+* Evaluate revenue distribution by ticket type and class
+* Support scheduling and operational optimization decisions
 
-### Operational Performance
-- Journey status breakdown: **On Time, Delayed, Cancelled**
-- Trip volume distribution by **day of week** and **time slots**
-- Peak travel periods (6 PM observed as highest traffic hour)
-- Route-wise delay minutes analysis
+---
 
-### Refund & Delay Insights
-- Refund revenue by **delay reason** (technical issues, staffing, signal failure, traffic, weather)
-- Refund-heavy routes and stations
-- Relationship between delays and refund volume
+## 🗂 Dataset
 
-### Passenger & Ticket Behavior
-- Revenue split by **ticket class** (Standard vs First Class)
-- Ticket type performance (Advance, Anytime, Off-Peak)
-- Purchase channel analysis (Online vs Station)
-- Railcard-based journey patterns (Adult, Senior, Disabled)
+* UK railway journey and ticket data
+
+**Key attributes:**
+
+* Journey time and delay information
+* Ticket type and pricing
+* Passenger demand patterns
+* Route and travel time details
+
+---
+
+## 🧹 Data Preparation
+
+* Cleaned missing and inconsistent values
+* Standardized categorical variables
+* Structured dataset for dashboard-ready analysis
+
+---
+
+## 📊 Key Metrics
+
+* On-time performance (%)
+* Delay frequency and peak delay windows
+* Revenue by ticket type and class
+* Passenger demand by time and route
+
+---
+
+## 📊 Dashboard Overview
+
+Developed a **Power BI dashboard** to provide a consolidated view of performance and revenue.
+
+### Dashboard Highlights
+
+* On-time vs delayed journey trends
+* Peak-hour demand analysis
+* Revenue distribution across ticket types
+* Route-level performance insights
+
+---
+
+## 🔍 Key Insights
+
+* Peak-hour congestion (morning & evening) drives higher delay rates
+* Revenue is concentrated in a few high-demand routes
+* Standard class dominates demand, indicating price sensitivity
+* Weekend operations show relatively weaker performance
+
+---
+
+## 💡 Operational Recommendations
+
+* Increase train frequency during peak hours to reduce congestion
+* Focus delay reduction efforts on high-traffic routes
+* Optimize ticket pricing and availability based on demand patterns
+* Improve weekend scheduling and resource allocation
+
+---
+
+## 📈 Business Impact
+
+* Improves service reliability and customer satisfaction
+* Supports data-driven scheduling and pricing decisions
+* Helps optimize revenue and operational efficiency
 
 ---
 
 ## 🛠 Tools & Technologies
-- **Power BI Desktop**
-  - DAX Measures
-  - Data Modeling
-  - Drill-through & Interactive Filters
-- **Data Visualization & KPI Design**
-- **Business & Operational Analytics**
+
+* Power BI – Dashboard and visualization
+* Excel / SQL – Data preparation and transformation
+
+---
+
+## 📌 Project Type
+
+* ✔ Operations Analytics
+* ✔ Revenue Analytics
+* ✔ Dashboarding & Visualization
+
+---
+
+## 📬 Author
+
+**Bodhisatva Mukherjee**
 
